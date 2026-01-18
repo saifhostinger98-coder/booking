@@ -1,0 +1,73 @@
+id,name,description,category,originalPrice,price,displayOrder
+pkg1,Royal Glow Package,Moroccan Bath (Fawn) + Full Face Threading + Clean Up Facial,package,165,124,1
+pkg2,Luxury Day Package,Japanese Scalp Cleansing + Kadi Meni-Pedi + Clean Up Facial,package,265,199,2
+pkg3,Complete Beauty Package,Seven Step Moroccan Bath + Pearl Facial + Full Body Wax (without Bikini),package,475,356,3
+pkg4,Spa & Massage Package,Moroccan Bath 4 Steps + 60 Min Massage + Hair Spa Classic,package,295,221,4
+pkg5,Bridal Preparation Package,Seven Step Stag Bath + Dr. Renaud Facial + Cat Eye Lashes + Kadi Russian Manicure,package,580,435,5
+pkg6,Quick Beauty Package,Clean Up Facial + Eyebrows Threading + Upper Lip Threading + Manicure & Pedicure,package,135,101,6
+e1,Cat Eye Lashes,Elegant cat eye effect,eyelash,125,94,7
+e2,Classic Lashes,Natural looking classic eyelash extensions,eyelash,75,56,8
+e3,Wipsy Lashes,Wispy, feathery look,eyelash,125,94,9
+e4,3 by 3 Lashes,Volume lash extensions,eyelash,75,56,10
+e5,Cluster Lashes,Cluster eyelash application,eyelash,100,75,11
+n1,Kadi Meni-Pedi,Professional Manicure + Luxury Pedicure + 10 Min Massage,nails,100,75,12
+n2,Kadi Combo,Manicure & Pedicure + Gelish Colour + 10 Min Massage,nails,160,120,13
+n3,Kadi Russian,Russian Manicure + Pedicure with Foot Spa + Gelish Colour & Paint + Full Massage,nails,350,263,14
+n4,Acrylic Nails,Full set acrylic nails,nails,300,225,15
+n5,Builder Gel,Builder gel application,nails,150,113,16
+n6,Fake Nails,Artificial nails application,nails,100,75,17
+m1,Fawn Bath,Moroccan Soap + 15 Min Steam + Lufa Scrubbing + Shampoo & Conditioner,moroccan,100,75,18
+m2,Yearling Bath,Moroccan Soap & Steam + Lufa Scrubbing + Oudh Scrub + Hair Mask + Shampoo & Conditioner,moroccan,150,113,19
+m3,Seven Step Stag Bath,Full Moroccan Ritual with 7 steps,moroccan,200,150,20
+f1,Clean Up,Basic facial cleaning,facial,50,38,21
+f2,Fruit Facial,Refreshing fruit facial,facial,75,56,22
+f3,VLCC Facial,VLCC professional facial,facial,135,101,23
+f4,Pearl Facial,Luxury pearl facial treatment,facial,175,131,24
+f5,Dr. Renaud Facial,Premium Dr. Renaud facial,facial,225,169,25
+h1,Classic Hair Spa,Classic hair spa treatment for nourishment and relaxation,hairSpa,75,56,26
+h2,Japanese Head Spa (Sakura Therapy),Scalp Cleansing + 15 Min Scalp Massage + Hot Japanese Hydra Massage + Hair Treatment + Coconut Face Mask + Hair Steam + Hand & Feet Massage + Quick Dry Wash - 60 Minutes,hairSpa,200,150,27
+h3,Japanese Head Spa (Hana Therapy),Scalp Cleansing + 5 Min Scalp Massage + Hot Japanese Hydra Massage + Hair Treatment + Coconut Face Mask + Hair Steam + Quick Dry Wash - 45 Minutes,hairSpa,150,113,28
+h4,Chinese Herbal Head Spa,Scalp Cleansing + 15 Min Scalp Massage + Hot Hydra Massage + Natural Chinese Herbs Treatment + Hair Steam + Quick Dry Wash + Relaxation Massage - 60 Minutes,hairSpa,250,188,29
+h5,Keratin Treatment,Price depends on hair length (199-399 AED),hairCare,299,225,30
+h6,Hair Protein Treatment,Price depends on hair length (199-399 AED),hairCare,299,225,31
+h7,Hair Color,Price depends on hair length (150-350 AED),hairCare,300,225,32
+h8,Root Touch Up,Root touch up coloring service,hairCare,150,113,33
+h9,Highlights,Price depends on hair length (150-350 AED),hairCare,300,225,34
+ma1,30 Minute Full Body Massage,30 minutes full body relaxation,massage,85,64,35
+ma2,60 Minute Full Body Massage,60 minutes full body relaxation,massage,150,113,36
+ma3,90 Minute Full Body Massage,90 minutes full body relaxation,massage,200,150,37
+t1,Upper Lip Threading,Precision upper lip threading,threading,10,8,38
+t2,Chin Threading,Chin area threading,threading,10,8,39
+t3,Forehead Threading,Forehead threading,threading,10,8,40
+t4,Eyebrows Threading,Eyebrow shaping with threading,threading,25,19,41
+t5,Full Face Threading,Complete face threading,threading,65,49,42
+w1,Underarms Waxing,Underarm waxing,waxing,25,19,43
+w2,Half Arms Waxing,Half arms waxing,waxing,35,26,44
+w3,Full Arms Waxing,Full arms waxing,waxing,45,34,45
+w4,Half Legs Waxing,Half legs waxing,waxing,40,30,46
+w5,Full Legs Waxing,Full legs waxing,waxing,55,41,47
+w6,Bikini Line Waxing,Bikini line waxing,waxing,60,45,48
+w7,Full Bikini Waxing,Full bikini waxing,waxing,90,68,49
+w8,Full Body Wax (without Bikini),Complete body waxing excluding bikini area,waxing,200,150,50
+w9,Full Body Wax (with Bikini),Complete body waxing including bikini area,waxing,230,173,51
+b1,Full Face Bleach,Complete face bleaching,bleach,55,41,52
+b2,Full Body Bleach (Special),Complete body bleaching treatment,bleach,180,135,53
+hs1,Kids Cut (below 9 Years),Haircut for children under 9 years,hairStyling,50,38,54
+hs2,Hair Trim (Straight/U Cut/V Cut),Basic hair trimming service,hairStyling,50,38,55
+hs3,Fringes,Fringe cutting and styling,hairStyling,25,19,56
+hs4,Hair Wash & Conditioning,Basic hair wash and conditioning,hairStyling,50,38,57
+hs6,Hair Wash & Conditioning (Keratin Treated),Special care for keratin treated hair,hairStyling,75,56,58
+hs7,Hair Wash & Blow Dry Straight (Short),Wash and blow dry for short hair,hairStyling,60,45,59
+hs8,Hair Wash & Blow Dry Straight (Medium),Wash and blow dry for medium length hair,hairStyling,75,56,60
+hs9,Hair Wash & Blow Dry Straight (Long),Wash and blow dry for long hair,hairStyling,100,75,61
+hs10,Hair Wash & Blow Dry Curl (Short),Wash and curly blow dry for short hair,hairStyling,75,56,62
+hs11,Hair Wash & Blow Dry Curl (Medium),Wash and curly blow dry for medium hair,hairStyling,100,75,63
+hs12,Hair Wash & Blow Dry Curl (Long),Wash and curly blow dry for long hair,hairStyling,120,90,64
+hs13,Flat Iron,Flat iron styling (starting price),hairStyling,120,90,65
+hs14,Curls,Curl styling (starting price),hairStyling,120,90,66
+hs15,Simple Hairstyle,Basic hairstyling service,hairStyling,100,75,67
+s1,Eyebrows Shama,Eyebrow shaping with shama,shama,30,23,68
+s2,Upper Lips Shama,Upper lip shama,shama,10,8,69
+s3,Chin Shama,Chin area shama,shama,15,11,70
+s4,Forehead Shama,Forehead shama,shama,20,15,71
+s5,Full Face Shama,Complete face shama treatment,shama,60,45,72
